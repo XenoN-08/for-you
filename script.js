@@ -223,7 +223,7 @@
     }
   }
 
-  // --- 5. Live Countdown to 20.12.2026 ---
+  // --- 5. Live Countdown to 20.12.2026 10:00 ---
   function plural(n, forms) {
     const mod10 = n % 10;
     const mod100 = n % 100;
@@ -233,7 +233,7 @@
   }
 
   function updateCountdown() {
-    const target = new Date('2026-12-20T00:00:00');
+    const target = new Date('2026-12-20T10:00:00');
     const now = new Date();
     const diff = target - now;
     const el = document.getElementById('countdown-values');
